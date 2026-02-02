@@ -1,0 +1,45 @@
+body {
+    text-align: center;
+    padding-top: 100px;
+    background-color: rgb(255, 255, 255);
+}
+h2, p {
+    padding-inline: 3px;
+    line-height: 5px;
+}
+/*Imagen de la bobilla*/
+#imagen {
+    width: 200px;
+    height: auto;
+}
+
+/*Boton de encener la bombilla*/
+#bulbo-on {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/*Interaccón con el boton*/
+#bulbo-on:hover {
+    background-color: #0056b3;
+
+}
+
+/*Boton de apagar bombilla*/
+#bulbo-off {
+    background-color: #f0394d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/*Interacción con el boton*/
+#bulbo-off:hover {
+    background-color: red;
+}
